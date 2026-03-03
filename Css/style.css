@@ -2,7 +2,7 @@
 body {
   margin: 0;
   padding: 0;
-  background-color: rgb(90, 66, 58);
+  background-color: rgb(16, 15, 14);
   font-family: Arial, Helvetica, sans-serif;
   color: white;
   text-align: center;
@@ -55,4 +55,16 @@ button {
 button:hover {
   color: white;
   border-color: white;
+}
+.logo {
+  color: #e50914; /* Netflix red */
+}
+.logo {
+  color: #e50914;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 70px;
+  letter-spacing: 4px;
+  text-align: center;
+  display: inline-block;
+  transform: perspective(500px) rotateX(10deg);
 }
